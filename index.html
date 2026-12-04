@@ -16,7 +16,7 @@
 <meta property="og:locale" content="nl_NL">
 <meta property="og:title" content="Boereboom Kachels &amp; Haarden | Best">
 <meta property="og:description" content="Gas- en houtkachels, haarden en schoorsteenonderhoud door een erkende ASPB-schoorsteenveger in Best.">
-<meta property="og:image" content="https://nboereboom.nl/wp-content/uploads/2021/10/Wanders_domus_1.jpg">
+<meta property="og:image" content="https://nboereboom.nl/wp-content/uploads/2021/10/Img_7-845x684.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -43,8 +43,8 @@
   :root{
     --ink:#1d1916;
     --coal:#2a2420;
-    --ember:#d9622b;
-    --ember-dark:#b84d1c;
+    --brand:#c4161c; /* rood van het logo (#e30613), iets dieper voor knoppen en tekst */
+    --brand-dark:#9d1015;
     --glow:#f4a259;
     --cream:#f7f1e8;
     --sand:#ece2d3;
@@ -69,18 +69,18 @@
   /* header */
   header{position:sticky;top:0;z-index:50;background:rgba(247,241,232,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--sand)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-  .brand-mark{width:42px;height:42px;border-radius:10px;background:linear-gradient(160deg,var(--glow),var(--ember-dark));display:grid;place-items:center;color:#fff;font-family:var(--serif);font-weight:700;font-size:22px;box-shadow:0 4px 14px rgba(217,98,43,.35)}
-  .brand-name{font-family:var(--serif);font-weight:700;font-size:21px;line-height:1.1}
-  .brand-sub{font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+  .nav{gap:20px}
+  .brand{display:block;min-width:0}
+  .brand img{display:block;width:328px;height:auto}
+  .menu{flex:none}
   .menu{display:flex;gap:28px;list-style:none;align-items:center}
   .menu a{text-decoration:none;font-weight:600;font-size:15px;color:var(--coal)}
-  .menu a:hover{color:var(--ember)}
+  .menu a:hover{color:var(--brand)}
   .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s, background .15s}
   .btn:hover{transform:translateY(-1px)}
-  .btn-ember,.menu a.btn-ember,.menu a.btn-ember:hover{color:#fff}
-  .btn-ember{background:#c2521d}
-  .btn-ember:hover{background:#a34316}
+  .btn-brand,.menu a.btn-brand,.menu a.btn-brand:hover{color:#fff}
+  .btn-brand{background:var(--brand)}
+  .btn-brand:hover{background:var(--brand-dark)}
   .btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
   .btn-ghost:hover{background:rgba(255,255,255,.1)}
   .burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
@@ -94,7 +94,7 @@
       linear-gradient(160deg,#2a2420 0%,#1d1916 100%);}
   .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:88px 22px 96px}
   .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--glow);font-weight:600;margin-bottom:18px}
-  .eyebrow::before{content:"";width:26px;height:2px;background:var(--glow)}
+  .eyebrow::before{content:"";width:26px;height:2px;background:currentColor}
   h1{font-family:var(--serif);font-weight:700;font-size:clamp(38px,5.4vw,62px);line-height:1.05;letter-spacing:-.01em;margin-bottom:22px}
   h1 em{font-style:normal;color:var(--glow)}
   .lead{font-size:19px;color:#e9dccb;max-width:540px;margin-bottom:32px}
@@ -103,43 +103,40 @@
   .trust div{display:flex;align-items:center;gap:8px}
   .trust svg{flex:none}
   .hero-photo{position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);
-    background:url("https://nboereboom.nl/wp-content/uploads/2021/10/Wanders_domus_1.jpg") center/cover, linear-gradient(170deg,#4a3a30,#1d1916);}
-  .hero-photo .flame{position:absolute;inset:auto 0 0 0;height:55%;background:radial-gradient(ellipse at 50% 100%, rgba(244,162,89,.55), transparent 70%);pointer-events:none}
+    isolation:isolate;background:linear-gradient(170deg,#4a3a30,#1d1916)}
   .badge-float{position:absolute;left:18px;bottom:22px;background:var(--cream);color:var(--ink);padding:16px 18px;border-radius:14px;box-shadow:0 14px 30px rgba(0,0,0,.3);display:flex;gap:12px;align-items:center;max-width:250px}
-  .badge-float strong{font-family:var(--serif);font-size:28px;color:var(--ember);line-height:1}
+  .badge-float strong{font-family:var(--serif);font-size:28px;color:var(--brand);line-height:1}
   .badge-float span{font-size:13px;line-height:1.35;color:var(--muted)}
 
   /* sections */
   section{padding:96px 0}
   .sec-head{max-width:660px;margin-bottom:52px}
-  .sec-head .eyebrow{color:var(--ember)}
-  .sec-head .eyebrow::before{background:var(--ember)}
+  .sec-head .eyebrow{color:var(--brand)}
   h2{font-family:var(--serif);font-weight:700;font-size:clamp(30px,3.6vw,44px);line-height:1.12;margin-bottom:16px}
   .sec-head p{color:var(--muted);font-size:18px}
 
   .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
   .card{display:flex;flex-direction:column;background:#fff;border-radius:var(--radius);padding:32px 28px;border:1px solid var(--sand);transition:box-shadow .2s, transform .2s}
   .card:hover{box-shadow:0 18px 40px rgba(42,36,32,.08);transform:translateY(-3px)}
-  .icon{width:54px;height:54px;border-radius:12px;background:#fbe7da;display:grid;place-items:center;margin-bottom:20px}
+  .icon{width:54px;height:54px;border-radius:12px;background:#f9e4dc;display:grid;place-items:center;margin-bottom:20px}
   .card h3{font-family:var(--serif);font-size:23px;margin-bottom:10px}
   .card p{color:var(--muted);font-size:16px;margin-bottom:16px}
   .card ul{list-style:none;font-size:15px}
   .card li{padding:5px 0 5px 24px;position:relative}
   .card li::before{content:"";position:absolute;left:2px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--glow)}
 
-  .card-link{margin-top:auto;padding-top:20px;font-weight:600;font-size:15px;color:var(--ember-dark);text-decoration:none}
+  .card-link{margin-top:auto;padding-top:20px;font-weight:600;font-size:15px;color:var(--brand-dark);text-decoration:none}
   .card-link:hover{text-decoration:underline}
 
   /* gallery */
   .dark{background:var(--coal);color:#fff}
   .dark .sec-head p{color:#cdbfae}
   .dark .eyebrow{color:var(--glow)}
-  .dark .eyebrow::before{background:var(--glow)}
   .gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:14px}
   .g{border-radius:12px;background-size:cover;background-position:center;position:relative;overflow:hidden}
   .g:first-child{grid-row:span 2}
   .g::after{content:attr(data-label);position:absolute;left:12px;bottom:12px;background:rgba(29,25,22,.75);color:#f3e7d8;font-size:12px;padding:5px 10px;border-radius:999px;letter-spacing:.02em}
-  .g1{background-image:url("https://nboereboom.nl/wp-content/uploads/2021/10/Img_7-845x684.jpg"),linear-gradient(150deg,#5a4536,#2a2420)}
+  .g1{background-position:50% 42%;background-image:url("hero.jpg"),linear-gradient(150deg,#5a4536,#2a2420)}
   .g2{background-image:url("https://nboereboom.nl/wp-content/uploads/2021/10/Wanders_oriana_drie.jpg"),linear-gradient(150deg,#6b4a33,#2a2420)}
   .g3{background-image:url("https://nboereboom.nl/wp-content/uploads/2022/02/404283_338225512886870_1785148196_n-720x684.jpg"),linear-gradient(150deg,#4d3b2f,#1d1916)}
   .g4{background-image:url("https://nboereboom.nl/wp-content/uploads/2022/02/418600_338225582886863_1403111570_n-720x684.jpg"),linear-gradient(150deg,#7a5236,#2a2420)}
@@ -148,7 +145,7 @@
 
   /* about */
   .about{display:grid;grid-template-columns:.95fr 1.05fr;gap:60px;align-items:center}
-  .about-visual{position:relative;aspect-ratio:1/1;border-radius:22px;background:linear-gradient(160deg,#f4a259 0%,#d9622b 55%,#8f3a14 100%);display:grid;place-items:center;overflow:hidden}
+  .about-visual{position:relative;aspect-ratio:1/1;border-radius:22px;background:linear-gradient(160deg,#f4a259 0%,#c4161c 55%,#8f3a14 100%);display:grid;place-items:center;overflow:hidden}
   .about-visual .since{position:absolute;bottom:22px;left:22px;right:22px;background:rgba(29,25,22,.93);color:#f3e7d8;border-radius:12px;padding:14px 16px;font-size:14px}
   .about-visual .since b{color:var(--glow)}
   .duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
@@ -160,7 +157,7 @@
   /* steps */
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
   .step{padding:30px 26px;border-radius:var(--radius);background:var(--sand);position:relative}
-  .step::before{counter-increment:s;content:counter(s);font-family:var(--serif);font-weight:700;font-size:44px;color:var(--ember);line-height:1;display:block;margin-bottom:14px}
+  .step::before{counter-increment:s;content:counter(s);font-family:var(--serif);font-weight:700;font-size:44px;color:var(--brand);line-height:1;display:block;margin-bottom:14px}
   .step h3{font-family:var(--serif);font-size:21px;margin-bottom:8px}
   .step p{color:var(--muted);font-size:16px}
 
@@ -171,7 +168,7 @@
   .band-item b{color:var(--ink);display:block;font-size:16px}
   .seal{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;flex:none}
   .seal.green{background:#e3efe4}
-  .seal.orange{background:#fbe7da}
+  .seal.orange{background:#f9e4dc}
 
   /* contact */
   .contact{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
@@ -187,7 +184,7 @@
   .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
   input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--sand);border-radius:10px;background:var(--cream);margin-bottom:16px;color:var(--ink)}
-  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ember);background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--coal);background:#fff}
   textarea{min-height:110px;resize:vertical}
   fieldset{border:0;min-width:0}
   legend{font-size:14px;font-weight:600;margin-bottom:8px}
@@ -197,8 +194,8 @@
   .chips label{position:relative}
   .chips input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
   .chips label:focus-within{outline:3px solid var(--glow);outline-offset:2px}
-  .chips input:checked + span{color:var(--ember-dark)}
-  .chips label:has(input:checked){border-color:var(--ember);background:#fbe7da}
+  .chips input:checked + span{color:#fff}
+  .chips label:has(input:checked){border-color:var(--coal);background:var(--coal)}
   form .btn{width:100%;justify-content:center;font-size:16px;padding:15px}
   form .btn[disabled]{opacity:.6;cursor:wait}
   .hp{position:absolute;left:-9999px}
@@ -241,7 +238,7 @@
 
   /* lont: voortgang onder de header en langs de stappen */
   .burn{position:absolute;left:0;right:0;bottom:-2px;height:3px;pointer-events:none}
-  .burn::before,.fuse::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ember-dark),var(--ember) 60%,var(--glow));transform-origin:0 0;transform:scaleX(var(--p,0))}
+  .burn::before,.fuse::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--brand-dark),var(--brand) 45%,#ee7a2b 80%,var(--glow));transform-origin:0 0;transform:scaleX(var(--p,0))}
   .burn i,.fuse i{position:absolute;top:50%;left:calc(var(--p,0)*100%);width:10px;height:10px;margin:-5px;border-radius:50%;background:#fff3d6;box-shadow:0 0 8px 3px var(--glow),0 0 22px 8px rgba(217,98,43,.65)}
   .steps{position:relative;padding-top:40px}
   .fuse{--p:1;position:absolute;top:0;left:0;right:0;height:4px;border-radius:4px;background:var(--sand)}
@@ -254,21 +251,31 @@
 
   /* menu */
   .menu li>a:not(.btn){position:relative}
-  .menu li>a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:2px;background:var(--ember);transform:scaleX(0);transform-origin:0 0;transition:transform .3s}
+  .menu li>a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:2px;background:var(--brand);transform:scaleX(0);transform-origin:0 0;transition:transform .3s}
   .menu li>a:hover::after,.menu li>a.now::after{transform:scaleX(1)}
 
   /* knoppen */
   .btn{position:relative;overflow:hidden}
-  .btn-ember::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,226,170,.5) 50%,transparent 65%);transform:translateX(-110%)}
-  .btn-ember:hover::after{transform:translateX(110%);transition:transform .7s}
+  .btn-brand::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,226,170,.5) 50%,transparent 65%);transform:translateX(-110%)}
+  .btn-brand:hover::after{transform:translateX(110%);transition:transform .7s}
 
   /* hero */
   .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 72% 100%,rgba(244,140,60,.5),transparent 55%)}
   .sparks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
   .hero-grid{position:relative}
   .hero-photo{transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .35s ease-out}
-  .hero-photo::before,.g::before{content:"";position:absolute;inset:0;background:inherit}
-  .hero-photo .flame{inset:0;height:auto;background:radial-gradient(circle at 44% 54%,rgba(255,170,70,.75),rgba(255,110,30,.25) 24%,transparent 48%);mix-blend-mode:screen;opacity:.5}
+  .g::before{content:"";position:absolute;inset:0;background:inherit}
+  /* foto + vuur: alle posities zijn percentages van hero.jpg, zodat het vuur precies achter het glas blijft */
+  .scene{position:absolute;left:-17.5%;top:-28.8%;width:135%;aspect-ratio:3/4;transform-origin:50.7% 65%}
+  .scene>*{position:absolute}
+  .scene img{inset:0;width:100%;height:100%;filter:sepia(.22) brightness(.7) contrast(1.08) saturate(1.25)}
+  .scene canvas{left:41%;top:60%;width:19.5%;height:9.5%;filter:blur(.6px);background:radial-gradient(ellipse at 50% 95%,#8a2f0a,#2a0f05 80%);
+    clip-path:polygon(1.5% 98.3%,1.5% 51.4%,3.2% 42.4%,7.7% 31.6%,14.1% 23.3%,24.4% 13.8%,35.9% 7.9%,48.7% 4.5%,64.1% 4%,75.6% 5.9%,85.9% 11.9%,93.6% 20.7%,97.4% 30.6%,98.5% 35.6%,98.1% 76.6%)}
+  .embers{left:41%;top:67.2%;width:19.5%;height:4%;background:#e0601c;mix-blend-mode:multiply;clip-path:polygon(1.5% 52%,98.1% 2%,98.5% 68%,1.5% 94%)}
+  .flame{inset:0;mix-blend-mode:screen;opacity:.6;pointer-events:none;background:
+    radial-gradient(ellipse 13% 8% at 50.7% 66%,rgba(255,150,60,.5),transparent),
+    radial-gradient(ellipse 34% 26% at 50.7% 66%,rgba(255,120,40,.5),transparent),
+    radial-gradient(ellipse 30% 9% at 55% 87%,rgba(255,130,50,.5),transparent)}
   h1 .w{display:inline-block}
   h1 em .w{background:linear-gradient(100deg,#f4a259 30%,#ffe3ad 48%,#f07a35 62%,#f4a259 80%) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-bottom:.12em;margin-bottom:-.12em}
 
@@ -290,8 +297,8 @@
   @media (prefers-reduced-motion: no-preference){
     .about-visual img{animation:drift 18s ease-in-out infinite alternate}
     .hero::before{animation:breathe 5s ease-in-out infinite alternate}
-    .hero-photo::before{animation:drift 18s ease-in-out infinite alternate}
-    .hero-photo .flame{animation:flicker 2.6s linear infinite}
+    .scene{animation:drift 18s ease-in-out infinite alternate}
+    .flame{animation:flicker 2.6s linear infinite}
     .js .hero .eyebrow,.js .lead,.js .hero-ctas,.js .trust{animation:rise .9s cubic-bezier(.2,.7,.2,1) backwards}
     .js .lead{animation-delay:.65s}
     .js .hero-ctas{animation-delay:.8s}
@@ -335,15 +342,17 @@
     .burger{display:block}
     .hero-grid,.about,.contact{grid-template-columns:1fr}
     .hero-grid{padding:56px 22px 64px;gap:40px}
-    .hero-photo{aspect-ratio:4/3}
-    .badge-float{left:14px;bottom:14px}
+    .badge-float{left:12px;bottom:12px;padding:10px 12px;gap:10px;max-width:235px}
+    .badge-float strong{font-size:22px}
+    .badge-float span{font-size:12px;line-height:1.3}
     .cards,.steps{grid-template-columns:1fr}
     .gallery{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}
     .g:first-child{grid-column:span 2;grid-row:auto}
     section{padding:68px 0}
     .foot{grid-template-columns:1fr}
     .row{grid-template-columns:1fr;gap:0}
-    .brand-sub{font-size:10px;letter-spacing:.04em;white-space:nowrap}
+    .brand img{width:272px}
+    .burger{flex:none}
     .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);padding:10px 12px;gap:10px;box-shadow:0 -6px 20px rgba(0,0,0,.25)}
     .callbar a{flex:1;justify-content:center;padding:12px}
     body{padding-bottom:70px}
@@ -355,8 +364,11 @@
     .menu li>a:not(.btn)::after{display:none}
     .steps{padding:0 0 0 30px}
     .fuse{top:0;bottom:0;left:4px;right:auto;width:4px;height:auto}
-    .fuse::before{background:linear-gradient(var(--ember-dark),var(--ember) 60%,var(--glow));transform:scaleY(var(--p,0))}
+    .fuse::before{background:linear-gradient(var(--brand-dark),var(--brand) 45%,#ee7a2b 80%,var(--glow));transform:scaleY(var(--p,0))}
     .fuse i{left:50%;top:calc(var(--p,0)*100%)}
+  }
+  @media (max-width: 360px){
+    .duo{grid-template-columns:1fr}
   }
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto}
@@ -370,12 +382,8 @@
 
 <header>
   <div class="wrap nav">
-    <a href="#top" class="brand" aria-label="Boereboom home">
-      <div class="brand-mark">B</div>
-      <div>
-        <div class="brand-name">Boereboom</div>
-        <div class="brand-sub">Kachels · Haarden · Schoorstenen</div>
-      </div>
+    <a href="#top" class="brand">
+      <img src="logo.webp" width="984" height="174" alt="N. Boereboom – Schoorsteenveegbedrijf, kachels en haarden">
     </a>
     <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
     <ul class="menu" id="menu">
@@ -383,7 +391,7 @@
       <li><a href="#projecten">Projecten</a></li>
       <li><a href="#over-ons">Over ons</a></li>
       <li><a href="#contact">Contact</a></li>
-      <li><a href="tel:+31499395648" class="btn btn-ember">
+      <li><a href="tel:+31499395648" class="btn btn-brand">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
         0499 39 56 48</a></li>
     </ul>
@@ -400,7 +408,7 @@
         <h1>Sfeervolle warmte in huis.<br><em>Een veilige schoorsteen</em> erbij.</h1>
         <p class="lead">Gas- en houtkachels, haarden en vakkundig schoorsteenonderhoud. Persoonlijk advies van A tot Z, door een erkende ASPB-schoorsteenveger.</p>
         <div class="hero-ctas">
-          <a href="#aanvraag" class="btn btn-ember">Vraag vrijblijvend advies</a>
+          <a href="#aanvraag" class="btn btn-brand">Vraag vrijblijvend advies</a>
           <a href="tel:+31499395648" class="btn btn-ghost">Bel 0499 39 56 48</a>
         </div>
         <div class="trust">
@@ -409,8 +417,13 @@
           <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4a259" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Direct contact met de eigenaar</div>
         </div>
       </div>
-      <div class="hero-photo" role="img" aria-label="Sfeervolle kachel">
-        <div class="flame"></div>
+      <div class="hero-photo">
+        <div class="scene">
+          <img src="hero.jpg" width="1350" height="1800" fetchpriority="high" alt="Houtkachel in een schouw met eikenhouten balk en donkere tegels">
+          <div class="embers"></div>
+          <div class="flame"></div>
+          <canvas data-fx="fire" aria-hidden="true"></canvas>
+        </div>
         <div class="badge-float"><strong>2009</strong><span>Sinds 2009 in handen van Nils &amp; Yvonne Boereboom</span></div>
       </div>
     </div>
@@ -419,8 +432,8 @@
   <div class="band">
     <div class="wrap band-inner">
       <div class="band-item"><div class="seal green"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2f6b3a" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><div><b>Erkend schoorsteenveger</b>Aangesloten bij de ASPB</div></div>
-      <div class="band-item"><div class="seal orange"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d9622b" stroke-width="2"><path d="M12 2c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-6 1-9z"/></svg></div><div><b>Gas én hout</b>Kachels en haarden in vele uitvoeringen</div></div>
-      <div class="band-item"><div class="seal orange"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d9622b" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><b>Vrijblijvend advies</b>Persoonlijk gesprek over uw wensen</div></div>
+      <div class="band-item"><div class="seal orange"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c4161c" stroke-width="2"><path d="M12 2c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-6 1-9z"/></svg></div><div><b>Gas én hout</b>Kachels en haarden in vele uitvoeringen</div></div>
+      <div class="band-item"><div class="seal orange"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c4161c" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><b>Vrijblijvend advies</b>Persoonlijk gesprek over uw wensen</div></div>
     </div>
   </div>
 
@@ -433,21 +446,21 @@
       </div>
       <div class="cards">
         <article class="card">
-          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#d9622b" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 21v-6a4 4 0 0 1 8 0v6"/><path d="M12 11c1 1 2 2 0 4-2-2-1-3 0-4z"/></svg></div>
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c4161c" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 21v-6a4 4 0 0 1 8 0v6"/><path d="M12 11c1 1 2 2 0 4-2-2-1-3 0-4z"/></svg></div>
           <h3>Kachels &amp; haarden</h3>
           <p>Gas- en houtkachels en haarden in verschillende types, afwerkingen en kleuren. Efficiënt én voordelig stoken.</p>
           <ul><li>Gaskachels en gashaarden</li><li>Houtkachels en inbouwhaarden</li><li>Installatie door Nils zelf</li><li>Persoonlijk advies bij u thuis</li></ul>
           <a class="card-link" href="#aanvraag" data-type="Advies kachel/haard">Advies aanvragen →</a>
         </article>
         <article class="card">
-          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#d9622b" stroke-width="2"><path d="M7 21V9h4v12"/><path d="M5 9h8"/><path d="M15 21V4"/><path d="M15 4l4 3-4 3"/></svg></div>
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c4161c" stroke-width="2"><path d="M7 21V9h4v12"/><path d="M5 9h8"/><path d="M15 21V4"/><path d="M15 4l4 3-4 3"/></svg></div>
           <h3>Vegen &amp; inspectie</h3>
           <p>Periodiek onderhoud van uw schoorsteenkanaal door een erkende ASPB-schoorsteenveger. Veilig stoken begint hier.</p>
           <ul><li>Schoorsteenvegen</li><li>Camera-inspecties</li><li>Rookproeven</li></ul>
           <a class="card-link" href="#aanvraag" data-type="Schoorsteen vegen">Veegafspraak aanvragen →</a>
         </article>
         <article class="card">
-          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#d9622b" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c4161c" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
           <h3>Rookkanalen &amp; renovatie</h3>
           <p>Nieuwe rookkanalen en renovatie van bestaande kanalen in alle mogelijke situaties, inclusief de buitenkant van de schoorsteen.</p>
           <ul><li>Installeren van rookkanalen</li><li>Renovatie van rookkanalen</li><li>Renovatie van schoorstenen</li></ul>
@@ -483,7 +496,7 @@
         <div class="since">Sinds <b>2009</b> zetten Nils en Yvonne het familiebedrijf van Nils' ouders voort.</div>
       </div>
       <div>
-        <div class="eyebrow" style="color:var(--ember)">Over ons</div>
+        <div class="eyebrow" style="color:var(--brand)">Over ons</div>
         <h2>Een klein familiebedrijf, met korte lijnen</h2>
         <p>Schoorsteenveegbedrijf N. Boereboom is een echt familiebedrijf. In 2009 namen Nils en Yvonne Boereboom het bedrijf over van Nils' ouders.</p>
         <p>We werken met z'n tweeën. Dat betekent: geen callcenter, maar altijd direct contact met de mensen die het werk doen.</p>
@@ -513,13 +526,13 @@
   <section id="contact" style="background:var(--sand)">
     <div class="wrap contact">
       <div class="contact-info">
-        <div class="eyebrow" style="color:var(--ember)">Contact</div>
+        <div class="eyebrow" style="color:var(--brand)">Contact</div>
         <h2>Benieuwd wat er mogelijk is?</h2>
         <p style="color:var(--muted)">Vraag vrijblijvend advies aan of plan direct een veegafspraak. We reageren zo snel mogelijk.</p>
         <ul class="info-list">
-          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9622b" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><small>Telefoon</small><a href="tel:+31499395648">0499 39 56 48</a></div></li>
-          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9622b" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><div><small>E-mail</small><a href="mailto:info@nboereboom.nl">info@nboereboom.nl</a></div></li>
-          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9622b" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><div><small>Adres</small><a href="https://www.google.com/maps/search/?api=1&query=Oogstvelden+52+Best" target="_blank" rel="noopener">Oogstvelden 52, 5685 JR Best</a></div></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c4161c" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><small>Telefoon</small><a href="tel:+31499395648">0499 39 56 48</a></div></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c4161c" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><div><small>E-mail</small><a href="mailto:info@nboereboom.nl">info@nboereboom.nl</a></div></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c4161c" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><div><small>Adres</small><a href="https://www.google.com/maps/search/?api=1&query=Oogstvelden+52+Best" target="_blank" rel="noopener">Oogstvelden 52, 5685 JR Best</a></div></li>
         </ul>
       </div>
 
@@ -554,7 +567,7 @@
           <label for="m">Uw vraag <span class="opt">(optioneel)</span></label><textarea id="m" name="Vraag" placeholder="Vertel kort wat u zoekt..."></textarea>
           <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off" aria-label="Niet invullen"></div>
           <div class="form-error" id="form-error" role="alert" hidden>Versturen is niet gelukt. Probeer het opnieuw of bel ons op <a href="tel:+31499395648">0499 39 56 48</a>.</div>
-          <button class="btn btn-ember" type="submit">Verstuur aanvraag</button>
+          <button class="btn btn-brand" type="submit">Verstuur aanvraag</button>
           <p class="form-note">We gebruiken uw gegevens alleen om uw aanvraag te beantwoorden.</p>
         </div>
         <div class="thanks" id="thanks" hidden>
@@ -565,7 +578,7 @@
             <p>Dit is een voorbeeld: er is niets verstuurd. In de echte website ontvangt Boereboom deze e-mail:</p>
             <div class="mail"><div class="mail-head" id="mail-subject"></div><dl id="mail-body"></dl></div>
           </div>
-          <button class="btn btn-ember" type="button" id="again">Nieuwe aanvraag</button>
+          <button class="btn btn-brand" type="button" id="again">Nieuwe aanvraag</button>
         </div>
       </form>
     </div>
@@ -578,7 +591,7 @@
       <div class="map-card">
         <h2>Kom langs in Best</h2>
         <p>Oogstvelden 52<br>5685 JR Best</p>
-        <a class="btn btn-ember" href="https://www.google.com/maps/dir/?api=1&amp;destination=Oogstvelden+52,+5685+JR+Best" target="_blank" rel="noopener">Plan uw route</a>
+        <a class="btn btn-brand" href="https://www.google.com/maps/dir/?api=1&amp;destination=Oogstvelden+52,+5685+JR+Best" target="_blank" rel="noopener">Plan uw route</a>
       </div>
     </div>
   </section>
@@ -588,10 +601,7 @@
   <div class="wrap">
     <div class="foot">
       <div>
-        <div class="brand" style="margin-bottom:14px">
-          <div class="brand-mark">B</div>
-          <div><div class="brand-name" style="color:#fff">Boereboom</div><div class="brand-sub" style="color:#a99b8a">Kachels · Haarden · Schoorstenen</div></div>
-        </div>
+        <div class="brand" style="margin-bottom:18px"><img src="logo-light.webp" width="984" height="174" loading="lazy" alt="N. Boereboom – Schoorsteenveegbedrijf, kachels en haarden"></div>
         <p>Familiebedrijf in Best voor kachels, haarden en erkend schoorsteenonderhoud.</p>
         <div class="listed">Ook te vinden op <b>MijnSchoorsteen.nl</b></div>
       </div>
@@ -609,7 +619,7 @@
 </footer>
 
 <div class="callbar">
-  <a href="tel:+31499395648" class="btn btn-ember">Bellen</a>
+  <a href="tel:+31499395648" class="btn btn-brand">Bellen</a>
   <a href="#aanvraag" class="btn btn-ghost">Aanvraag</a>
 </div>
 
@@ -758,7 +768,7 @@
     });
   }
 
-  // Vonken op canvas; draait alleen als het in beeld is
+  // Vonken en vuur op canvas; draait alleen als het in beeld is
   const glowSprite = (r, g, b) => {
     const c = document.createElement('canvas'); c.width = c.height = 64;
     const x = c.getContext('2d'), grad = x.createRadialGradient(32, 32, 0, 32, 32, 32);
@@ -781,6 +791,30 @@
         const s = p.size * (1 - k * 0.5);
         x.drawImage(p.size > 7 ? mid : hot, p.x - s, p.y - s, s * 2, s * 2);
       }
+    },
+    // Vlammen achter het glas; de basis loopt schuin mee met het rooster
+    fire: {
+      count: () => 26,
+      spawn: (w, h) => {
+        const u = rnd(0.08, 0.92), centre = 1 - Math.abs(u - 0.5) * 1.5;
+        return { x: u * w, y: h * (1.02 - 0.21 * u), tall: h * rnd(0.4, 1) * (0.4 + centre * 0.6), wide: w * rnd(0.07, 0.17), sway: rnd(0, 6.3), life: rnd(45, 120) };
+      },
+      draw(x, p, k) {
+        const H = p.tall * Math.pow(Math.sin(Math.PI * k), 0.7) * (0.88 + 0.12 * Math.sin(p.age * 0.33 + p.sway));
+        const W = p.wide, tip = p.x + Math.sin(p.age * 0.09 + p.sway) * W * 0.55, y = p.y;
+        const g = x.createLinearGradient(0, y, 0, y - H - 1);
+        g.addColorStop(0, 'rgba(255,110,30,.28)');
+        g.addColorStop(0.3, 'rgba(255,150,60,.46)');
+        g.addColorStop(0.65, 'rgba(245,95,22,.4)');
+        g.addColorStop(1, 'rgba(200,45,8,0)');
+        x.globalAlpha = Math.min(1, k * 5, (1 - k) * 5);
+        x.fillStyle = g;
+        x.beginPath();
+        x.moveTo(p.x - W * 0.4, y);
+        x.bezierCurveTo(p.x - W * 0.8, y - H * 0.4, tip - W * 0.1, y - H * 0.55, tip, y - H);
+        x.bezierCurveTo(tip + W * 0.12, y - H * 0.6, p.x + W * 0.8, y - H * 0.35, p.x + W * 0.4, y);
+        x.fill();
+      }
     }
   };
 
@@ -797,7 +831,7 @@
       });
     };
     const resize = () => {
-      const dpr = Math.min(devicePixelRatio || 1, 1.5);
+      const dpr = Math.min(devicePixelRatio || 1, canvas.clientWidth < 400 ? 3 : 1.5);
       w = canvas.clientWidth; h = canvas.clientHeight;
       canvas.width = w * dpr; canvas.height = h * dpr;
       x.setTransform(dpr, 0, 0, dpr, 0, 0);
